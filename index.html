@@ -70,7 +70,9 @@
 
   /* About */
   .about { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
-  .about-img { aspect-ratio: 4/3; border-radius: var(--radius); background: linear-gradient(135deg, #d9cfb8, #b9a77f); display: grid; place-items: center; color: #5b4c2a; font-weight: 600; text-align: center; padding: 20px; }
+  .about-img { margin: 0; }
+  .about-img img { display: block; width: 100%; height: auto; border-radius: var(--radius); box-shadow: 0 8px 28px rgba(0,0,0,.15); }
+  .about-img figcaption { margin-top: 12px; text-align: center; font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 1.2rem; color: var(--navy); }
   .about p { margin-bottom: 16px; }
 
   /* Events */
@@ -189,14 +191,14 @@
 
 <section id="nosotros" class="alt">
   <div class="container about">
-    <div class="about-img">[ Foto de la parroquia ]</div>
+    <figure class="about-img"><img src="img/fachada.jpg" alt="Fachada de la sede provisional de la Parroquia San Juan Pablo II, con el escudo de San Juan Pablo II en las cristaleras" width="1079" height="630" loading="lazy"><figcaption>«Aquí Jesús acoge a los pecadores y los invita a su mesa»</figcaption></figure>
     <div>
       <div class="section-title" style="text-align:left;margin-bottom:24px">
         <h2>Nuestra Parroquia</h2>
         <div class="bar" style="margin-left:0"></div>
       </div>
       <p>La Parroquia San Juan Pablo II es una comunidad católica de la Diócesis de Albacete, dedicada al santo Papa que nos invitó a abrir de par en par las puertas a Cristo y a servir con alegría a nuestros hermanos.</p>
-      <p>Actualmente nos reunimos en nuestra sede provisional de la Ctra. de Madrid, 29 bajo (esquina con c/ Concejal Antolín Tendero).</p>
+      <p>La parroquia todavía no cuenta con un templo propio. Nos reunimos en nuestra sede provisional, un local acondicionado como capilla en la Ctra. de Madrid, 29 bajo (esquina con c/ Concejal Antolín Tendero). Sus cristaleras lucen el escudo de San Juan Pablo II y su lema, <em>Totus Tuus</em>.</p>
       <p class="placeholder">[Historia de la parroquia y nombre del párroco — por completar.]</p>
     </div>
   </div>
