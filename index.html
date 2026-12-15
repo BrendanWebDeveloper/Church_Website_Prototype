@@ -47,7 +47,8 @@
   .btn:hover { filter: brightness(1.08); }
 
   /* Sections */
-  section { padding: 80px 0; }
+  section { padding: 80px 0; scroll-margin-top: 64px; }
+  .grid.events-grid { grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); }
   .section-title { text-align: center; margin-bottom: 48px; }
   .section-title h2 { font-size: 2.5rem; }
   .section-title .bar { width: 60px; height: 3px; background: var(--gold); margin: 12px auto 0; }
@@ -76,6 +77,9 @@
   .event h3 { font-size: 1.3rem; }
   .event p { color: var(--muted); font-size: .95rem; }
 
+  .event.past { opacity: .5; }
+  .event.past h3::after { content: "Celebrado"; display: block; font-family: "Source Sans 3", sans-serif; font-size: .8rem; color: var(--muted); }
+  .events-note { text-align: center; margin-top: 32px; font-size: 1.05rem; }
   /* Donate */
   .donate { background: var(--navy); color: #fff; text-align: center; }
   .donate h2 { color: #fff; font-size: 2.4rem; margin-bottom: 12px; }
@@ -143,7 +147,7 @@
         <ul>
           <li><span>Sábado (Vigilia)</span><span class="placeholder">19:00</span></li>
           <li><span>Domingo</span><span class="placeholder">10:00</span></li>
-          <li><span>Domingo</span><span class="placeholder">12:00</span></li>
+          <li><span>Domingo</span><span>12:00</span></li>
           <li><span>Domingo</span><span class="placeholder">19:00</span></li>
         </ul>
       </div>
@@ -157,7 +161,7 @@
         <h3>Confesiones y Adoración</h3>
         <ul>
           <li><span>Confesiones</span><span class="placeholder">Antes de cada Misa</span></li>
-          <li><span>Adoración</span><span class="placeholder">Jueves 19:00</span></li>
+          <li><span>Adoración (Hora Totus Tuus)</span><span>Lunes 20:00</span></li>
           <li><span>Rosario</span><span class="placeholder">Diario 19:00</span></li>
         </ul>
       </div>
@@ -202,26 +206,33 @@
       <div class="bar"></div>
     </div>
     <div class="grid">
-      <div class="card"><div class="icon">🎶</div><h3>Coro</h3><p>Alabamos a Dios con nuestras voces en cada Misa.</p></div>
-      <div class="card"><div class="icon">🙌</div><h3>Grupo de Jóvenes</h3><p>Fe, amistad y servicio para jóvenes.</p></div>
-      <div class="card"><div class="icon">📖</div><h3>Estudio Bíblico</h3><p>Profundizamos juntos en la Palabra de Dios.</p></div>
-      <div class="card"><div class="icon">🤝</div><h3>Cáritas Parroquial</h3><p>Acogida y ayuda a las familias que más lo necesitan.</p></div>
+      <div class="card"><div class="icon">🎶</div><h3>Coro Parroquial</h3><p>Alabamos a Dios con nuestras voces. Cada Navidad preparamos el Concierto de Villancicos.</p></div>
+      <div class="card"><div class="icon">📖</div><h3>Catequesis de Iniciación Cristiana</h3><p>Acompañamos a los niños en su preparación para la Primera Comunión.</p></div>
+      <div class="card"><div class="icon">🕊️</div><h3>Grupos de Confirmación</h3><p>Jóvenes que crecen en la fe y se preparan para recibir el Espíritu Santo.</p></div>
+      <div class="card"><div class="icon">⚔️</div><h3>Orden de Caballeros de San Juan Pablo II</h3><p>Al servicio de la parroquia y de la devoción a nuestro santo patrón.</p></div>
     </div>
-    <p style="text-align:center;margin-top:28px;color:var(--muted)" class="placeholder">[Lista de grupos por confirmar con la parroquia]</p>
+    <p style="text-align:center;margin-top:28px;color:var(--muted)" class="placeholder">[¿Hay más grupos (Cáritas, jóvenes...)? Por confirmar con la parroquia]</p>
   </div>
 </section>
 
 <section id="eventos">
   <div class="container">
     <div class="section-title">
-      <h2>Próximos Eventos</h2>
+      <h2>Adviento y Navidad 2026</h2>
       <div class="bar"></div>
     </div>
-    <div class="grid">
-      <div class="event"><div class="date"><div class="d">29</div><div class="m">Nov</div></div><div><h3>Programa de Adviento 2026</h3><p>Celebraciones y actividades para preparar la Navidad. Consulta el programa completo en Facebook.</p></div></div>
-      <div class="event"><div class="date"><div class="d">24</div><div class="m">Dic</div></div><div><h3>Misa del Gallo</h3><p class="placeholder">24:00</p></div></div>
-      <div class="event"><div class="date"><div class="d">25</div><div class="m">Dic</div></div><div><h3>Natividad del Señor</h3><p class="placeholder">12:00</p></div></div>
+    <div class="grid events-grid">
+      <div class="event" data-end="2026-11-29"><div class="date"><div class="d">29</div><div class="m">Nov</div></div><div><h3>Inicio del Adviento</h3><p>Presentación y bendición de los niños que recibirán la Primera Comunión.</p><p>Bendición de la corona de Adviento · Misa a las 12:00</p></div></div>
+      <div class="event" data-end="2026-12-08"><div class="date"><div class="d">8</div><div class="m">Dic</div></div><div><h3>Inmaculada Concepción</h3><p>Clausura del Año Mariano Parroquial · Misa a las 12:00</p><p>Aniversario del estandarte de la Orden de Caballeros de San Juan Pablo II</p></div></div>
+      <div class="event" data-end="2026-12-12"><div class="date"><div class="d">12</div><div class="m">Dic</div></div><div><h3>Fiesta de Ntra. Sra. de Guadalupe</h3><p>Archicofradía Universal de Santa María de Guadalupe · Misa a las 11:00</p></div></div>
+      <div class="event" data-end="2026-12-16"><div class="date"><div class="d" style="font-size:1.3rem">14–16</div><div class="m">Dic</div></div><div><h3>Sembradores de Estrellas</h3><p>Celebración de Catequesis de Iniciación Cristiana · 18:00</p><p>Bendición de las figuras del Niño Jesús y del Nacimiento parroquial. Encendido del Árbol de Navidad</p></div></div>
+      <div class="event" data-end="2026-12-17"><div class="date"><div class="d" style="font-size:1.3rem">16–17</div><div class="m">Dic</div></div><div><h3>Navidad con «The Chosen»</h3><p>Celebración con los grupos de Confirmación</p><p>Capítulo «Los Tres Reyes» · 18:00</p></div></div>
+      <div class="event" data-end="2026-12-19"><div class="date"><div class="d">19</div><div class="m">Dic</div></div><div><h3>Retiro de Adviento</h3><p>Inicio a las 07:30 con la Misa «Rorate Coeli»</p></div></div>
+      <div class="event" data-end="2026-12-19"><div class="date"><div class="d">19</div><div class="m">Dic</div></div><div><h3>IV Concierto de Villancicos</h3><p>Coro parroquial y niños de Confirmación</p><p>Representación de Navidad · 18:00</p></div></div>
+      <div class="event" data-end="2026-12-24"><div class="date"><div class="d">24</div><div class="m">Dic</div></div><div><h3>Misa del Gallo</h3><p class="placeholder">[Hora por confirmar]</p></div></div>
+      <div class="event" data-end="2026-12-25"><div class="date"><div class="d">25</div><div class="m">Dic</div></div><div><h3>Natividad del Señor</h3><p class="placeholder">[Hora por confirmar]</p></div></div>
     </div>
+    <p class="events-note">Cada <strong>lunes</strong> a las 20:00: <strong>Hora Totus Tuus</strong>, Adoración Eucarística.</p>
   </div>
 </section>
 
@@ -257,6 +268,10 @@
 </footer>
 
 <script>
+  const today = new Date(); today.setHours(0,0,0,0);
+  document.querySelectorAll('.event[data-end]').forEach(e => {
+    if (new Date(e.dataset.end + 'T23:59:59') < today) e.classList.add('past');
+  });
   const menu = document.getElementById('menu');
   document.getElementById('menuBtn').addEventListener('click', () => menu.classList.toggle('open'));
   menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
