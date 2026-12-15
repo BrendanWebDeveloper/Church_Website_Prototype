@@ -104,6 +104,29 @@
   .trip-info h3 { color: var(--gold); font-size: 1.6rem; margin-bottom: 8px; }
   .trip-info a { color: #fff; }
 
+  /* Posters */
+  .gallery-wrap { position: relative; }
+  .gallery { display: flex; align-items: flex-start; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 4px 18px; scrollbar-width: thin; }
+  .poster { flex: 0 0 min(260px, 72vw); scroll-snap-align: start; background: none; border: 0; padding: 0; cursor: zoom-in; text-align: center; font: inherit; color: var(--navy); }
+  .poster img { display: block; width: 100%; height: auto; border-radius: 8px; box-shadow: 0 8px 22px rgba(0,0,0,.18); transition: transform .2s; }
+  .poster:hover img, .poster:focus-visible img { transform: translateY(-4px); }
+  .poster span { display: block; margin-top: 10px; font-weight: 600; font-size: .95rem; }
+  .gal-nav { position: absolute; top: 40%; z-index: 2; width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--navy); color: #fff; font-size: 1.8rem; line-height: 1; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,.25); }
+  .gal-nav.prev { left: -14px; } .gal-nav.next { right: -14px; }
+  .gal-hint { text-align: center; color: var(--muted); font-size: .9rem; margin-top: 6px; }
+  .sub-btn { text-align: center; margin: -8px 0 20px; }
+  .see-poster { margin-top: 10px; background: var(--gold-light); color: var(--navy); border: 1px solid var(--gold); border-radius: 20px; padding: 6px 14px; font: 600 .85rem "Source Sans 3", sans-serif; cursor: pointer; }
+  .see-poster:hover { background: var(--gold); }
+  .lightbox { position: fixed; inset: 0; z-index: 50; background: rgba(10,16,32,.92); display: flex; align-items: center; justify-content: center; padding: 16px; }
+  .lightbox[hidden] { display: none; }
+  .lightbox figure { margin: 0; max-width: 100%; text-align: center; }
+  .lightbox img { max-width: min(92vw, 720px); max-height: 82vh; width: auto; height: auto; border-radius: 6px; }
+  .lightbox figcaption { color: #fff; margin-top: 10px; font-weight: 600; }
+  .lb-close { position: absolute; top: 10px; right: 14px; background: none; border: 0; color: #fff; font-size: 2.6rem; cursor: pointer; width: 48px; height: 48px; }
+  .lb-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 48px; height: 48px; border-radius: 50%; border: 0; background: rgba(255,255,255,.15); color: #fff; font-size: 2rem; cursor: pointer; }
+  .lb-prev { left: 10px; } .lb-next { right: 10px; }
+  @media (prefers-reduced-motion: reduce) { .poster img { transition: none; } html { scroll-behavior: auto; } }
+
   /* Donate */
   .donate { background: var(--navy); color: #fff; text-align: center; }
   .donate h2 { color: #fff; font-size: 2.4rem; margin-bottom: 12px; }
@@ -141,6 +164,7 @@
         <li><a href="#sacramentos">Sacramentos</a></li>
         <li><a href="#ministerios">Ministerios</a></li>
         <li><a href="#eventos">Eventos</a></li>
+        <li><a href="#carteles">Carteles</a></li>
         <li><a href="#peregrinaciones">Peregrinaciones</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
@@ -246,17 +270,19 @@
       <div class="bar"></div>
     </div>
     <h3 class="subhead">Adviento 2026</h3>
+    <p class="sub-btn"><button class="see-poster" type="button" data-i="0">🖼️ Ver cartel</button></p>
     <div class="grid events-grid">
       <div class="event" data-end="2026-11-29"><div class="date"><div class="d">29</div><div class="m">Nov</div></div><div><h3>Inicio del Adviento</h3><p>Presentación y bendición de los niños que recibirán la Primera Comunión.</p><p>Bendición de la corona de Adviento · Misa a las 12:00</p></div></div>
       <div class="event" data-end="2026-12-08"><div class="date"><div class="d">8</div><div class="m">Dic</div></div><div><h3>Inmaculada Concepción</h3><p>Clausura del Año Mariano Parroquial · Misa a las 12:00</p><p>Aniversario del estandarte de la Orden de Caballeros de San Juan Pablo II</p></div></div>
       <div class="event" data-end="2026-12-12"><div class="date"><div class="d">12</div><div class="m">Dic</div></div><div><h3>Fiesta de Ntra. Sra. de Guadalupe</h3><p>Archicofradía Universal de Santa María de Guadalupe · Misa a las 11:00</p></div></div>
-      <div class="event" data-end="2026-12-23"><div class="date"><div class="d" style="font-size:1.3rem">14–23</div><div class="m">Dic</div></div><div><h3>Misa «Rorate Coeli»</h3><p><strong>Cada día a las 7:15 · En la Parroquia de San Juan Bautista</strong></p><p>Misa al amanecer, a la luz de las velas, como expresión de la espera del Señor que viene, de la mano de María, la Virgen del Adviento. Organiza la Misión Diocesana «Camino Contigo».</p><p class="tip">🕯️ No olvides traer tu propia vela o lámpara encendida.</p></div></div>
+      <div class="event" data-end="2026-12-23"><div class="date"><div class="d" style="font-size:1.3rem">14–23</div><div class="m">Dic</div></div><div><h3>Misa «Rorate Coeli»</h3><p><strong>Cada día a las 7:15 · En la Parroquia de San Juan Bautista</strong></p><p>Misa al amanecer, a la luz de las velas, como expresión de la espera del Señor que viene, de la mano de María, la Virgen del Adviento. Organiza la Misión Diocesana «Camino Contigo».</p><p class="tip">🕯️ No olvides traer tu propia vela o lámpara encendida.</p><button class="see-poster" type="button" data-i="1">🖼️ Ver cartel</button></div></div>
       <div class="event" data-end="2026-12-16"><div class="date"><div class="d" style="font-size:1.3rem">14–16</div><div class="m">Dic</div></div><div><h3>Sembradores de Estrellas</h3><p>Celebración de Catequesis de Iniciación Cristiana · 18:00</p><p>Bendición de las figuras del Niño Jesús y del Nacimiento parroquial. Encendido del Árbol de Navidad</p></div></div>
       <div class="event" data-end="2026-12-17"><div class="date"><div class="d" style="font-size:1.3rem">16–17</div><div class="m">Dic</div></div><div><h3>Navidad con «The Chosen»</h3><p>Celebración con los grupos de Confirmación</p><p>Capítulo «Los Tres Reyes» · 18:00</p></div></div>
-      <div class="event" data-end="2026-12-19"><div class="date"><div class="d">19</div><div class="m">Dic</div></div><div><h3>Retiro de Adviento</h3><ul class="schedule"><li><b>07:30</b> Misa «Rorate Coeli»</li><li><b>08:30</b> Chocolate con churros</li><li><b>09:00</b> Meditación y tercer encuentro de la Misión Diocesana «Camino Contigo»</li><li><b>11:00</b> Rezo del Santo Rosario</li></ul></div></div>
-      <div class="event" data-end="2026-12-19"><div class="date"><div class="d">19</div><div class="m">Dic</div></div><div><h3>Belén Viviente · IV Concierto de Villancicos</h3><p>Con la participación del Coro de la Parroquia y los niños de Catequesis, con villancicos entre las escenas del Belén.</p><p><strong>18:00 · Entrada libre</strong></p></div></div>
+      <div class="event" data-end="2026-12-19"><div class="date"><div class="d">19</div><div class="m">Dic</div></div><div><h3>Retiro de Adviento</h3><ul class="schedule"><li><b>07:30</b> Misa «Rorate Coeli»</li><li><b>08:30</b> Chocolate con churros</li><li><b>09:00</b> Meditación y tercer encuentro de la Misión Diocesana «Camino Contigo»</li><li><b>11:00</b> Rezo del Santo Rosario</li></ul><button class="see-poster" type="button" data-i="2">🖼️ Ver cartel</button></div></div>
+      <div class="event" data-end="2026-12-19"><div class="date"><div class="d">19</div><div class="m">Dic</div></div><div><h3>Belén Viviente · IV Concierto de Villancicos</h3><p>Con la participación del Coro de la Parroquia y los niños de Catequesis, con villancicos entre las escenas del Belén.</p><p><strong>18:00 · Entrada libre</strong></p><button class="see-poster" type="button" data-i="3">🖼️ Ver cartel</button></div></div>
     </div>
     <h3 class="subhead">Celebraciones de Navidad 2026/27</h3>
+    <p class="sub-btn"><button class="see-poster" type="button" data-i="4">🖼️ Ver cartel</button></p>
     <div class="grid events-grid">
       <div class="event" data-end="2026-12-24"><div class="date"><div class="d">24</div><div class="m">Dic</div></div><div><h3>Misa del Gallo</h3><p><strong>24:00</strong> · Misa</p></div></div>
       <div class="event" data-end="2026-12-25"><div class="date"><div class="d">25</div><div class="m">Dic</div></div><div><h3>Natividad del Señor</h3><p><strong>12:00</strong> · Misa</p></div></div>
@@ -276,6 +302,35 @@
   </div>
 </section>
 
+<section id="carteles">
+  <div class="container">
+    <div class="section-title">
+      <h2>Carteles de la Parroquia</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="gallery-wrap">
+      <button class="gal-nav prev" type="button" aria-label="Carteles anteriores">‹</button>
+      <div class="gallery" id="gallery">
+      <button class="poster" type="button" data-i="0" aria-label="Ver cartel: Programa de Adviento 2026"><img src="img/carteles/adviento-2026-mini.jpg" alt="Cartel: Programa de Adviento 2026" width="360" height="542" loading="lazy"><span>Programa de Adviento 2026</span></button>
+      <button class="poster" type="button" data-i="1" aria-label="Ver cartel: Misa «Rorate Coeli» · 14–23 dic"><img src="img/carteles/rorate-coeli-mini.jpg" alt="Cartel: Misa «Rorate Coeli» · 14–23 dic" width="360" height="495" loading="lazy"><span>Misa «Rorate Coeli» · 14–23 dic</span></button>
+      <button class="poster" type="button" data-i="2" aria-label="Ver cartel: Retiro de Adviento · 19 dic"><img src="img/carteles/retiro-adviento-mini.jpg" alt="Cartel: Retiro de Adviento · 19 dic" width="360" height="534" loading="lazy"><span>Retiro de Adviento · 19 dic</span></button>
+      <button class="poster" type="button" data-i="3" aria-label="Ver cartel: Belén Viviente · 19 dic"><img src="img/carteles/belen-viviente-mini.jpg" alt="Cartel: Belén Viviente · 19 dic" width="360" height="530" loading="lazy"><span>Belén Viviente · 19 dic</span></button>
+      <button class="poster" type="button" data-i="4" aria-label="Ver cartel: Celebraciones de Navidad 2026/27"><img src="img/carteles/navidad-2026-27-mini.jpg" alt="Cartel: Celebraciones de Navidad 2026/27" width="360" height="540" loading="lazy"><span>Celebraciones de Navidad 2026/27</span></button>
+      <button class="poster" type="button" data-i="5" aria-label="Ver cartel: Peregrinaciones 2027"><img src="img/carteles/peregrinaciones-2027-mini.jpg" alt="Cartel: Peregrinaciones 2027" width="360" height="531" loading="lazy"><span>Peregrinaciones 2027</span></button>
+      </div>
+      <button class="gal-nav next" type="button" aria-label="Carteles siguientes">›</button>
+    </div>
+    <p class="gal-hint">Toca un cartel para verlo en grande.</p>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Cartel">
+  <button class="lb-close" type="button" aria-label="Cerrar">×</button>
+  <button class="lb-nav lb-prev" type="button" aria-label="Cartel anterior">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-nav lb-next" type="button" aria-label="Cartel siguiente">›</button>
+</div>
+
 <section id="peregrinaciones" class="alt">
   <div class="container">
     <div class="section-title">
@@ -288,6 +343,7 @@
       <div class="trip"><div class="trip-top" style="background:linear-gradient(135deg,#b5683f,#e3b46f)"><span>⛪</span></div><div class="trip-body"><h3>Región de Murcia</h3><p class="trip-date">Del 24 al 29 de junio</p><p class="trip-note">XII Peregrinación · España, tierra de María</p></div></div>
       <div class="trip"><div class="trip-top" style="background:linear-gradient(135deg,#8a7a4a,#d4c08a)"><span>🫒</span></div><div class="trip-body"><h3>Tierra Santa</h3><p class="trip-date">Del 23 al 30 de agosto</p></div></div>
     </div>
+    <p class="sub-btn" style="margin-top:28px"><button class="see-poster" type="button" data-i="5">🖼️ Ver cartel</button></p>
     <div class="trip-info">
       <h3>Información e inscripciones</h3>
       <p>En el despacho parroquial · Ctra. de Madrid, 29 · 02005 Albacete</p>
@@ -337,6 +393,23 @@
   const menu = document.getElementById('menu');
   document.getElementById('menuBtn').addEventListener('click', () => menu.classList.toggle('open'));
   menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+  { const P=[["img/carteles/adviento-2026.jpg","Programa de Adviento 2026"],["img/carteles/rorate-coeli.jpg","Misa «Rorate Coeli» · 14–23 dic"],["img/carteles/retiro-adviento.jpg","Retiro de Adviento · 19 dic"],["img/carteles/belen-viviente.jpg","Belén Viviente · 19 dic"],["img/carteles/navidad-2026-27.jpg","Celebraciones de Navidad 2026/27"],["img/carteles/peregrinaciones-2027.jpg","Peregrinaciones 2027"]];
+    const lb=document.getElementById('lightbox'), im=document.getElementById('lbImg'), cap=document.getElementById('lbCap');
+    let cur=0, last=null;
+    const show=i=>{ cur=(i+P.length)%P.length; im.src=P[cur][0]; im.alt='Cartel: '+P[cur][1]; cap.textContent=P[cur][1]; };
+    const open=(i,btn)=>{ last=btn; show(i); lb.hidden=false; document.body.style.overflow='hidden'; lb.querySelector('.lb-close').focus(); };
+    const close=()=>{ lb.hidden=true; document.body.style.overflow=''; if(last) last.focus(); };
+    document.querySelectorAll('[data-i]').forEach(b=>b.addEventListener('click',()=>open(+b.dataset.i,b)));
+    lb.querySelector('.lb-close').addEventListener('click',close);
+    lb.querySelector('.lb-prev').addEventListener('click',()=>show(cur-1));
+    lb.querySelector('.lb-next').addEventListener('click',()=>show(cur+1));
+    lb.addEventListener('click',e=>{ if(e.target===lb) close(); });
+    document.addEventListener('keydown',e=>{ if(lb.hidden) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') show(cur-1); if(e.key==='ArrowRight') show(cur+1); });
+    const g=document.getElementById('gallery');
+    const step=()=>g.querySelector('.poster').offsetWidth+20;
+    document.querySelector('.gal-nav.prev').addEventListener('click',()=>g.scrollBy({left:-step(),behavior:'smooth'}));
+    document.querySelector('.gal-nav.next').addEventListener('click',()=>g.scrollBy({left:step(),behavior:'smooth'}));
+  }
 </script>
 </body>
 </html>
