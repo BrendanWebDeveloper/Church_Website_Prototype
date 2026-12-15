@@ -34,7 +34,6 @@
   nav a { text-decoration: none; font-weight: 600; font-size: .95rem; opacity: .9; }
   nav a:hover { color: var(--gold); opacity: 1; }
   .nav-right { display: flex; align-items: center; gap: 12px; }
-  .lang-btn { background: transparent; border: 1px solid var(--gold); color: var(--gold); border-radius: 20px; padding: 4px 12px; cursor: pointer; font-weight: 600; }
   .menu-btn { display: none; background: none; border: 0; color: #fff; font-size: 1.6rem; cursor: pointer; }
 
   /* Hero */
@@ -109,58 +108,57 @@
     </a>
     <nav>
       <ul id="menu">
-        <li><a href="#misas" data-es="Misas" data-en="Mass Times">Misas</a></li>
-        <li><a href="#nosotros" data-es="Nosotros" data-en="About">Nosotros</a></li>
-        <li><a href="#sacramentos" data-es="Sacramentos" data-en="Sacraments">Sacramentos</a></li>
-        <li><a href="#ministerios" data-es="Ministerios" data-en="Ministries">Ministerios</a></li>
-        <li><a href="#eventos" data-es="Eventos" data-en="Events">Eventos</a></li>
-        <li><a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a></li>
+        <li><a href="#misas">Misas</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#sacramentos">Sacramentos</a></li>
+        <li><a href="#ministerios">Ministerios</a></li>
+        <li><a href="#eventos">Eventos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
       </ul>
     </nav>
     <div class="nav-right">
-      <button class="lang-btn" id="langBtn" aria-label="Change language">EN</button>
-      <button class="menu-btn" id="menuBtn" aria-label="Menu">&#9776;</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menú">&#9776;</button>
     </div>
   </div>
 </header>
 
 <section class="hero" id="inicio">
   <h1>Parroquia San Juan Pablo II</h1>
-  <p class="quote" data-es="«Todos sois bienvenidos»" data-en="“All are welcome”">«Todos sois bienvenidos»</p>
-  <p data-es="Centro Parroquial San Juan Pablo II · Albacete · Diócesis de Albacete" data-en="San Juan Pablo II Parish Centre · Albacete · Diocese of Albacete">Centro Parroquial San Juan Pablo II · Albacete · Diócesis de Albacete</p>
-  <a href="#misas" class="btn btn-gold" data-es="Horario de Misas" data-en="Mass Times">Horario de Misas</a>
-  <a href="#contacto" class="btn btn-outline" data-es="Visítanos" data-en="Visit Us">Visítanos</a>
+  <p class="quote">«Todos sois bienvenidos»</p>
+  <p>Centro Parroquial San Juan Pablo II · Albacete · Diócesis de Albacete</p>
+  <a href="#misas" class="btn btn-gold">Horario de Misas</a>
+  <a href="#contacto" class="btn btn-outline">Visítanos</a>
   <a href="https://wa.me/34648491579" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp</a>
 </section>
 
 <section id="misas">
   <div class="container">
     <div class="section-title">
-      <h2 data-es="Horario de Misas" data-en="Mass Schedule">Horario de Misas</h2>
+      <h2>Horario de Misas</h2>
       <div class="bar"></div>
     </div>
     <div class="grid">
       <div class="card">
-        <h3 data-es="Fin de Semana" data-en="Weekend">Fin de Semana</h3>
+        <h3>Fin de Semana</h3>
         <ul>
-          <li><span data-es="Sábado (Vigilia)" data-en="Saturday (Vigil)">Sábado (Vigilia)</span><span class="placeholder">19:00</span></li>
-          <li><span data-es="Domingo" data-en="Sunday">Domingo</span><span class="placeholder">10:00</span></li>
-          <li><span data-es="Domingo" data-en="Sunday">Domingo</span><span class="placeholder">12:00</span></li>
-          <li><span data-es="Domingo" data-en="Sunday">Domingo</span><span class="placeholder">19:00</span></li>
+          <li><span>Sábado (Vigilia)</span><span class="placeholder">19:00</span></li>
+          <li><span>Domingo</span><span class="placeholder">10:00</span></li>
+          <li><span>Domingo</span><span class="placeholder">12:00</span></li>
+          <li><span>Domingo</span><span class="placeholder">19:00</span></li>
         </ul>
       </div>
       <div class="card">
-        <h3 data-es="Entre Semana" data-en="Weekdays">Entre Semana</h3>
+        <h3>Entre Semana</h3>
         <ul>
-          <li><span data-es="Lunes – Viernes" data-en="Monday – Friday">Lunes – Viernes</span><span class="placeholder">19:30</span></li>
+          <li><span>Lunes – Viernes</span><span class="placeholder">19:30</span></li>
         </ul>
       </div>
       <div class="card">
-        <h3 data-es="Confesiones y Adoración" data-en="Confession & Adoration">Confesiones y Adoración</h3>
+        <h3>Confesiones y Adoración</h3>
         <ul>
-          <li><span data-es="Confesiones" data-en="Confession">Confesiones</span><span class="placeholder">Antes de cada Misa</span></li>
-          <li><span data-es="Adoración" data-en="Adoration">Adoración</span><span class="placeholder">Jueves 19:00</span></li>
-          <li><span data-es="Rosario" data-en="Rosary">Rosario</span><span class="placeholder">Diario 19:00</span></li>
+          <li><span>Confesiones</span><span class="placeholder">Antes de cada Misa</span></li>
+          <li><span>Adoración</span><span class="placeholder">Jueves 19:00</span></li>
+          <li><span>Rosario</span><span class="placeholder">Diario 19:00</span></li>
         </ul>
       </div>
     </div>
@@ -169,15 +167,15 @@
 
 <section id="nosotros" class="alt">
   <div class="container about">
-    <div class="about-img" data-es="[ Foto de la parroquia ]" data-en="[ Parish photo ]">[ Foto de la parroquia ]</div>
+    <div class="about-img">[ Foto de la parroquia ]</div>
     <div>
       <div class="section-title" style="text-align:left;margin-bottom:24px">
-        <h2 data-es="Nuestra Parroquia" data-en="Our Parish">Nuestra Parroquia</h2>
+        <h2>Nuestra Parroquia</h2>
         <div class="bar" style="margin-left:0"></div>
       </div>
-      <p data-es="La Parroquia San Juan Pablo II es una comunidad católica de la Diócesis de Albacete, dedicada al santo Papa que nos invitó a abrir de par en par las puertas a Cristo y a servir con alegría a nuestros hermanos." data-en="San Juan Pablo II Parish is a Catholic community in the Diocese of Albacete, dedicated to the saintly Pope who invited us to open wide the doors to Christ and to serve one another with joy.">La Parroquia San Juan Pablo II es una comunidad católica de la Diócesis de Albacete, dedicada al santo Papa que nos invitó a abrir de par en par las puertas a Cristo y a servir con alegría a nuestros hermanos.</p>
-      <p data-es="Actualmente nos reunimos en nuestra sede provisional de la Ctra. de Madrid, 29 bajo (esquina con c/ Concejal Antolín Tendero)." data-en="We currently gather at our temporary home at Ctra. de Madrid, 29 bajo (corner of c/ Concejal Antolín Tendero).">Actualmente nos reunimos en nuestra sede provisional de la Ctra. de Madrid, 29 bajo (esquina con c/ Concejal Antolín Tendero).</p>
-      <p class="placeholder" data-es="[Historia de la parroquia y nombre del párroco — por completar.]" data-en="[Parish history and pastor's name — to be filled in.]">[Historia de la parroquia y nombre del párroco — por completar.]</p>
+      <p>La Parroquia San Juan Pablo II es una comunidad católica de la Diócesis de Albacete, dedicada al santo Papa que nos invitó a abrir de par en par las puertas a Cristo y a servir con alegría a nuestros hermanos.</p>
+      <p>Actualmente nos reunimos en nuestra sede provisional de la Ctra. de Madrid, 29 bajo (esquina con c/ Concejal Antolín Tendero).</p>
+      <p class="placeholder">[Historia de la parroquia y nombre del párroco — por completar.]</p>
     </div>
   </div>
 </section>
@@ -185,14 +183,14 @@
 <section id="sacramentos">
   <div class="container">
     <div class="section-title">
-      <h2 data-es="Sacramentos" data-en="Sacraments">Sacramentos</h2>
+      <h2>Sacramentos</h2>
       <div class="bar"></div>
     </div>
     <div class="grid">
-      <div class="card"><div class="icon">💧</div><h3 data-es="Bautismo" data-en="Baptism">Bautismo</h3><p data-es="Charlas prebautismales para padres y padrinos. Contacta con el despacho parroquial." data-en="Pre-baptism classes for parents and godparents. Please contact the parish office.">Charlas prebautismales para padres y padrinos. Contacta con el despacho parroquial.</p></div>
-      <div class="card"><div class="icon">🍞</div><h3 data-es="Primera Comunión" data-en="First Communion">Primera Comunión</h3><p data-es="Catequesis para niños. Inscripciones al inicio del curso." data-en="Religious education for children. Registration at the start of the school year.">Catequesis para niños. Inscripciones al inicio del curso.</p></div>
-      <div class="card"><div class="icon">🕊️</div><h3 data-es="Confirmación" data-en="Confirmation">Confirmación</h3><p data-es="Preparación para jóvenes y adultos." data-en="Preparation for youth and adults.">Preparación para jóvenes y adultos.</p></div>
-      <div class="card"><div class="icon">💍</div><h3 data-es="Matrimonio" data-en="Marriage">Matrimonio</h3><p data-es="Contacta con nosotros al menos seis meses antes de la fecha de la boda." data-en="Please contact us at least six months before your desired date.">Contacta con nosotros al menos seis meses antes de la fecha de la boda.</p></div>
+      <div class="card"><div class="icon">💧</div><h3>Bautismo</h3><p>Charlas prebautismales para padres y padrinos. Contacta con el despacho parroquial.</p></div>
+      <div class="card"><div class="icon">🍞</div><h3>Primera Comunión</h3><p>Catequesis para niños. Inscripciones al inicio del curso.</p></div>
+      <div class="card"><div class="icon">🕊️</div><h3>Confirmación</h3><p>Preparación para jóvenes y adultos.</p></div>
+      <div class="card"><div class="icon">💍</div><h3>Matrimonio</h3><p>Contacta con nosotros al menos seis meses antes de la fecha de la boda.</p></div>
     </div>
   </div>
 </section>
@@ -200,54 +198,54 @@
 <section id="ministerios" class="alt">
   <div class="container">
     <div class="section-title">
-      <h2 data-es="Ministerios" data-en="Ministries">Ministerios</h2>
+      <h2>Ministerios</h2>
       <div class="bar"></div>
     </div>
     <div class="grid">
-      <div class="card"><div class="icon">🎶</div><h3 data-es="Coro" data-en="Choir">Coro</h3><p data-es="Alabamos a Dios con nuestras voces en cada Misa." data-en="We praise God with our voices at every Mass.">Alabamos a Dios con nuestras voces en cada Misa.</p></div>
-      <div class="card"><div class="icon">🙌</div><h3 data-es="Grupo de Jóvenes" data-en="Youth Group">Grupo de Jóvenes</h3><p data-es="Fe, amistad y servicio para jóvenes." data-en="Faith, friendship and service for young people.">Fe, amistad y servicio para jóvenes.</p></div>
-      <div class="card"><div class="icon">📖</div><h3 data-es="Estudio Bíblico" data-en="Bible Study">Estudio Bíblico</h3><p data-es="Profundizamos juntos en la Palabra de Dios." data-en="Growing together in the Word of God.">Profundizamos juntos en la Palabra de Dios.</p></div>
-      <div class="card"><div class="icon">🤝</div><h3 data-es="Cáritas Parroquial" data-en="Parish Caritas">Cáritas Parroquial</h3><p data-es="Acogida y ayuda a las familias que más lo necesitan." data-en="Welcoming and helping the families most in need.">Acogida y ayuda a las familias que más lo necesitan.</p></div>
+      <div class="card"><div class="icon">🎶</div><h3>Coro</h3><p>Alabamos a Dios con nuestras voces en cada Misa.</p></div>
+      <div class="card"><div class="icon">🙌</div><h3>Grupo de Jóvenes</h3><p>Fe, amistad y servicio para jóvenes.</p></div>
+      <div class="card"><div class="icon">📖</div><h3>Estudio Bíblico</h3><p>Profundizamos juntos en la Palabra de Dios.</p></div>
+      <div class="card"><div class="icon">🤝</div><h3>Cáritas Parroquial</h3><p>Acogida y ayuda a las familias que más lo necesitan.</p></div>
     </div>
-    <p style="text-align:center;margin-top:28px;color:var(--muted)" class="placeholder" data-es="[Lista de grupos por confirmar con la parroquia]" data-en="[Group list to be confirmed with the parish]">[Lista de grupos por confirmar con la parroquia]</p>
+    <p style="text-align:center;margin-top:28px;color:var(--muted)" class="placeholder">[Lista de grupos por confirmar con la parroquia]</p>
   </div>
 </section>
 
 <section id="eventos">
   <div class="container">
     <div class="section-title">
-      <h2 data-es="Próximos Eventos" data-en="Upcoming Events">Próximos Eventos</h2>
+      <h2>Próximos Eventos</h2>
       <div class="bar"></div>
     </div>
     <div class="grid">
-      <div class="event"><div class="date"><div class="d">29</div><div class="m">Nov</div></div><div><h3 data-es="Programa de Adviento 2026" data-en="Advent 2026 Programme">Programa de Adviento 2026</h3><p data-es="Celebraciones y actividades para preparar la Navidad. Consulta el programa completo en Facebook." data-en="Celebrations and activities to prepare for Christmas. See the full programme on Facebook.">Celebraciones y actividades para preparar la Navidad. Consulta el programa completo en Facebook.</p></div></div>
-      <div class="event"><div class="date"><div class="d">24</div><div class="m">Dic</div></div><div><h3 data-es="Misa del Gallo" data-en="Midnight Mass">Misa del Gallo</h3><p class="placeholder">24:00</p></div></div>
-      <div class="event"><div class="date"><div class="d">25</div><div class="m">Dic</div></div><div><h3 data-es="Natividad del Señor" data-en="Christmas Day">Natividad del Señor</h3><p class="placeholder">12:00</p></div></div>
+      <div class="event"><div class="date"><div class="d">29</div><div class="m">Nov</div></div><div><h3>Programa de Adviento 2026</h3><p>Celebraciones y actividades para preparar la Navidad. Consulta el programa completo en Facebook.</p></div></div>
+      <div class="event"><div class="date"><div class="d">24</div><div class="m">Dic</div></div><div><h3>Misa del Gallo</h3><p class="placeholder">24:00</p></div></div>
+      <div class="event"><div class="date"><div class="d">25</div><div class="m">Dic</div></div><div><h3>Natividad del Señor</h3><p class="placeholder">12:00</p></div></div>
     </div>
   </div>
 </section>
 
 <section class="donate">
   <div class="container">
-    <h2 data-es="Apoya a tu Parroquia" data-en="Support Your Parish">Apoya a tu Parroquia</h2>
-    <p data-es="Tu generosidad sostiene nuestra misión, nuestros ministerios y el cuidado de nuestro templo." data-en="Your generosity sustains our mission, our ministries and the care of our church.">Tu generosidad sostiene nuestra misión, nuestros ministerios y el cuidado de nuestro templo.</p>
-    <a href="#" class="btn btn-gold" data-es="Donar en línea" data-en="Give Online">Donar en línea</a>
+    <h2>Apoya a tu Parroquia</h2>
+    <p>Tu generosidad sostiene nuestra misión, nuestros ministerios y el cuidado de nuestro templo.</p>
+    <a href="#" class="btn btn-gold">Donar en línea</a>
   </div>
 </section>
 
 <section id="contacto" class="alt">
   <div class="container">
     <div class="section-title">
-      <h2 data-es="Visítanos" data-en="Visit Us">Visítanos</h2>
+      <h2>Visítanos</h2>
       <div class="bar"></div>
     </div>
     <div class="contact">
       <div class="contact-info">
-        <p><strong data-es="Dirección" data-en="Address">Dirección</strong>Ctra. de Madrid, 29 bajo, 02005 Albacete<br><small data-es="(Sede provisional · esquina c/ Concejal Antolín Tendero)" data-en="(Temporary home · corner of c/ Concejal Antolín Tendero)">(Sede provisional · esquina c/ Concejal Antolín Tendero)</small></p>
-        <p><strong data-es="Teléfono" data-en="Phone">Teléfono</strong><a href="tel:+34648491579">648 49 15 79</a> · <a href="https://wa.me/34648491579" target="_blank" rel="noopener">WhatsApp</a></p>
-        <p><strong data-es="Correo" data-en="Email">Correo</strong><a href="mailto:sanjuanpablo@diocesisalbacete.org">sanjuanpablo@diocesisalbacete.org</a></p>
-        <p><strong data-es="Despacho Parroquial" data-en="Parish Office">Despacho Parroquial</strong><span class="placeholder">Martes y jueves 18:00 – 19:30</span></p>
-        <p><strong>Facebook</strong><a href="https://www.facebook.com/share/1LR5zJt2Ht/" target="_blank" rel="noopener" data-es="Síguenos en Facebook" data-en="Follow us on Facebook">Síguenos en Facebook</a></p>
+        <p><strong>Dirección</strong>Ctra. de Madrid, 29 bajo, 02005 Albacete<br><small>(Sede provisional · esquina c/ Concejal Antolín Tendero)</small></p>
+        <p><strong>Teléfono</strong><a href="tel:+34648491579">648 49 15 79</a> · <a href="https://wa.me/34648491579" target="_blank" rel="noopener">WhatsApp</a></p>
+        <p><strong>Correo</strong><a href="mailto:sanjuanpablo@diocesisalbacete.org">sanjuanpablo@diocesisalbacete.org</a></p>
+        <p><strong>Despacho Parroquial</strong><span class="placeholder">Martes y jueves 18:00 – 19:30</span></p>
+        <p><strong>Facebook</strong><a href="https://www.facebook.com/share/1LR5zJt2Ht/" target="_blank" rel="noopener">Síguenos en Facebook</a></p>
       </div>
       <iframe class="map" title="Mapa" loading="lazy" style="border:0;width:100%" src="https://maps.google.com/maps?q=Carretera%20de%20Madrid%2029%2C%2002005%20Albacete&amp;z=16&amp;output=embed"></iframe>
     </div>
@@ -255,18 +253,10 @@
 </section>
 
 <footer>
-  <p>© 2026 Parroquia San Juan Pablo II · Albacete · <span data-es="Prototipo — la información resaltada en amarillo está por confirmar." data-en="Prototype — information highlighted in yellow is still to be confirmed.">Prototipo — la información resaltada en amarillo está por confirmar.</span></p>
+  <p>© 2026 Parroquia San Juan Pablo II · Albacete · <span>Prototipo — la información resaltada en amarillo está por confirmar.</span></p>
 </footer>
 
 <script>
-  const btn = document.getElementById('langBtn');
-  let lang = 'es';
-  btn.addEventListener('click', () => {
-    lang = lang === 'es' ? 'en' : 'es';
-    document.documentElement.lang = lang;
-    btn.textContent = lang === 'es' ? 'EN' : 'ES';
-    document.querySelectorAll('[data-' + lang + ']').forEach(el => { el.textContent = el.dataset[lang]; });
-  });
   const menu = document.getElementById('menu');
   document.getElementById('menuBtn').addEventListener('click', () => menu.classList.toggle('open'));
   menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
