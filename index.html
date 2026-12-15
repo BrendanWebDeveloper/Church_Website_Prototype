@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parroquia San Juan Pablo II</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1d2b4f;
+    --navy-dark: #131d36;
+    --gold: #c9a24a;
+    --gold-light: #f3e7c6;
+    --cream: #faf7f0;
+    --text: #2b2b2b;
+    --muted: #666;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Source Sans 3", system-ui, sans-serif; color: var(--text); background: var(--cream); line-height: 1.6; }
+  h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; color: var(--navy); line-height: 1.2; }
+  a { color: inherit; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+  .placeholder { background: #fff3b0; border-bottom: 2px dashed #d4a017; padding: 0 3px; }
+
+  /* Header */
+  header { position: sticky; top: 0; z-index: 10; background: var(--navy); color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: "Cormorant Garamond", serif; font-size: 1.35rem; font-weight: 700; }
+  .brand svg { width: 28px; height: 28px; fill: var(--gold); }
+  nav ul { display: flex; gap: 22px; list-style: none; }
+  nav a { text-decoration: none; font-weight: 600; font-size: .95rem; opacity: .9; }
+  nav a:hover { color: var(--gold); opacity: 1; }
+  .nav-right { display: flex; align-items: center; gap: 12px; }
+  .lang-btn { background: transparent; border: 1px solid var(--gold); color: var(--gold); border-radius: 20px; padding: 4px 12px; cursor: pointer; font-weight: 600; }
+  .menu-btn { display: none; background: none; border: 0; color: #fff; font-size: 1.6rem; cursor: pointer; }
+
+  /* Hero */
+  .hero { background: linear-gradient(rgba(19,29,54,.72), rgba(19,29,54,.72)), radial-gradient(circle at 30% 20%, #3a4f86, #1d2b4f 70%); color: #fff; text-align: center; padding: 110px 20px 100px; }
+  .hero h1 { color: #fff; font-size: clamp(2.4rem, 6vw, 4rem); margin-bottom: 12px; }
+  .hero p { font-size: 1.2rem; max-width: 640px; margin: 0 auto 28px; opacity: .92; }
+  .hero .quote { font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 1.4rem; color: var(--gold-light); margin-bottom: 30px; }
+  .btn { display: inline-block; padding: 12px 26px; border-radius: 30px; font-weight: 600; text-decoration: none; margin: 6px; }
+  .btn-gold { background: var(--gold); color: var(--navy-dark); }
+  .btn-outline { border: 2px solid #fff; color: #fff; }
+  .btn:hover { filter: brightness(1.08); }
+
+  /* Sections */
+  section { padding: 80px 0; }
+  .section-title { text-align: center; margin-bottom: 48px; }
+  .section-title h2 { font-size: 2.5rem; }
+  .section-title .bar { width: 60px; height: 3px; background: var(--gold); margin: 12px auto 0; }
+  .alt { background: #fff; }
+
+  /* Mass times */
+  .grid { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .card { background: #fff; border-radius: var(--radius); padding: 28px; box-shadow: 0 4px 16px rgba(0,0,0,.06); border-top: 4px solid var(--gold); }
+  .alt .card { background: var(--cream); }
+  .card h3 { font-size: 1.5rem; margin-bottom: 12px; }
+  .card ul { list-style: none; }
+  .card li { padding: 6px 0; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; gap: 12px; }
+  .card li:last-child { border-bottom: 0; }
+  .icon { width: 44px; height: 44px; border-radius: 50%; background: var(--gold-light); display: grid; place-items: center; font-size: 1.3rem; margin-bottom: 14px; }
+
+  /* About */
+  .about { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+  .about-img { aspect-ratio: 4/3; border-radius: var(--radius); background: linear-gradient(135deg, #d9cfb8, #b9a77f); display: grid; place-items: center; color: #5b4c2a; font-weight: 600; text-align: center; padding: 20px; }
+  .about p { margin-bottom: 16px; }
+
+  /* Events */
+  .event { display: flex; gap: 18px; background: #fff; border-radius: var(--radius); padding: 20px; box-shadow: 0 4px 16px rgba(0,0,0,.06); }
+  .date { flex: 0 0 70px; background: var(--navy); color: #fff; border-radius: 8px; text-align: center; padding: 8px 0; }
+  .date .d { font-size: 1.8rem; font-weight: 700; line-height: 1; }
+  .date .m { text-transform: uppercase; font-size: .8rem; color: var(--gold); }
+  .event h3 { font-size: 1.3rem; }
+  .event p { color: var(--muted); font-size: .95rem; }
+
+  /* Donate */
+  .donate { background: var(--navy); color: #fff; text-align: center; }
+  .donate h2 { color: #fff; font-size: 2.4rem; margin-bottom: 12px; }
+  .donate p { max-width: 600px; margin: 0 auto 24px; opacity: .9; }
+
+  /* Contact */
+  .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .contact-info p { margin-bottom: 14px; }
+  .contact-info strong { color: var(--navy); display: block; }
+  .map { border-radius: var(--radius); background: repeating-linear-gradient(45deg, #e8e3d6, #e8e3d6 12px, #f1ede3 12px, #f1ede3 24px); min-height: 280px; display: grid; place-items: center; color: var(--muted); font-weight: 600; }
+
+  footer { background: var(--navy-dark); color: #c8cbe0; text-align: center; padding: 30px 20px; font-size: .9rem; }
+  footer a { color: var(--gold); }
+
+  @media (max-width: 820px) {
+    nav ul { display: none; position: absolute; top: 64px; left: 0; right: 0; background: var(--navy); flex-direction: column; padding: 16px 20px; gap: 14px; }
+    nav ul.open { display: flex; }
+    .menu-btn { display: block; }
+    .about, .contact { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#inicio" class="brand">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 2h3v5h5v3h-5v12h-3V10h-5V7h5z"/></svg>
+      San Juan Pablo II
+    </a>
+    <nav>
+      <ul id="menu">
+        <li><a href="#misas" data-es="Misas" data-en="Mass Times">Misas</a></li>
+        <li><a href="#nosotros" data-es="Nosotros" data-en="About">Nosotros</a></li>
+        <li><a href="#sacramentos" data-es="Sacramentos" data-en="Sacraments">Sacramentos</a></li>
+        <li><a href="#ministerios" data-es="Ministerios" data-en="Ministries">Ministerios</a></li>
+        <li><a href="#eventos" data-es="Eventos" data-en="Events">Eventos</a></li>
+        <li><a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <button class="lang-btn" id="langBtn" aria-label="Change language">EN</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">&#9776;</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <h1>Parroquia San Juan Pablo II</h1>
+  <p class="quote" data-es="«¡No tengan miedo! ¡Abran de par en par las puertas a Cristo!»" data-en="“Do not be afraid! Open wide the doors to Christ!”">«¡No tengan miedo! ¡Abran de par en par las puertas a Cristo!»</p>
+  <p data-es="Una comunidad católica de fe, familia y servicio. ¡Bienvenidos a casa!" data-en="A Catholic community of faith, family and service. Welcome home!">Una comunidad católica de fe, familia y servicio. ¡Bienvenidos a casa!</p>
+  <a href="#misas" class="btn btn-gold" data-es="Horario de Misas" data-en="Mass Times">Horario de Misas</a>
+  <a href="#contacto" class="btn btn-outline" data-es="Visítanos" data-en="Visit Us">Visítanos</a>
+</section>
+
+<section id="misas">
+  <div class="container">
+    <div class="section-title">
+      <h2 data-es="Horario de Misas" data-en="Mass Schedule">Horario de Misas</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3 data-es="Fin de Semana" data-en="Weekend">Fin de Semana</h3>
+        <ul>
+          <li><span data-es="Sábado (Vigilia)" data-en="Saturday (Vigil)">Sábado (Vigilia)</span><span class="placeholder">6:00 PM</span></li>
+          <li><span data-es="Domingo" data-en="Sunday">Domingo</span><span class="placeholder">8:00 AM</span></li>
+          <li><span data-es="Domingo" data-en="Sunday">Domingo</span><span class="placeholder">10:30 AM</span></li>
+          <li><span data-es="Domingo" data-en="Sunday">Domingo</span><span class="placeholder">12:30 PM</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 data-es="Entre Semana" data-en="Weekdays">Entre Semana</h3>
+        <ul>
+          <li><span data-es="Lunes – Viernes" data-en="Monday – Friday">Lunes – Viernes</span><span class="placeholder">7:00 PM</span></li>
+          <li><span data-es="Primer Viernes" data-en="First Friday">Primer Viernes</span><span class="placeholder">7:00 PM</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 data-es="Confesiones y Adoración" data-en="Confession & Adoration">Confesiones y Adoración</h3>
+        <ul>
+          <li><span data-es="Confesiones" data-en="Confession">Confesiones</span><span class="placeholder">Sáb 4:00 PM</span></li>
+          <li><span data-es="Adoración" data-en="Adoration">Adoración</span><span class="placeholder">Jue 6:00 PM</span></li>
+          <li><span data-es="Rosario" data-en="Rosary">Rosario</span><span class="placeholder">Diario 6:30 PM</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="nosotros" class="alt">
+  <div class="container about">
+    <div class="about-img" data-es="[ Foto de la parroquia ]" data-en="[ Parish photo ]">[ Foto de la parroquia ]</div>
+    <div>
+      <div class="section-title" style="text-align:left;margin-bottom:24px">
+        <h2 data-es="Nuestra Parroquia" data-en="Our Parish">Nuestra Parroquia</h2>
+        <div class="bar" style="margin-left:0"></div>
+      </div>
+      <p data-es="Somos una comunidad católica dedicada a San Juan Pablo II, el Papa que nos enseñó a abrir el corazón a Cristo y a servir con alegría a nuestros hermanos." data-en="We are a Catholic community dedicated to Saint John Paul II, the Pope who taught us to open our hearts to Christ and to serve one another with joy.">Somos una comunidad católica dedicada a San Juan Pablo II, el Papa que nos enseñó a abrir el corazón a Cristo y a servir con alegría a nuestros hermanos.</p>
+      <p class="placeholder" data-es="[Historia de la parroquia, nombre del párroco y diócesis — por completar con la información de Facebook.]" data-en="[Parish history, pastor's name and diocese — to be filled in from the Facebook page.]">[Historia de la parroquia, nombre del párroco y diócesis — por completar con la información de Facebook.]</p>
+    </div>
+  </div>
+</section>
+
+<section id="sacramentos">
+  <div class="container">
+    <div class="section-title">
+      <h2 data-es="Sacramentos" data-en="Sacraments">Sacramentos</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="icon">💧</div><h3 data-es="Bautismo" data-en="Baptism">Bautismo</h3><p data-es="Pláticas prebautismales para padres y padrinos. Comuníquese con la oficina parroquial." data-en="Pre-baptism classes for parents and godparents. Please contact the parish office.">Pláticas prebautismales para padres y padrinos. Comuníquese con la oficina parroquial.</p></div>
+      <div class="card"><div class="icon">🍞</div><h3 data-es="Primera Comunión" data-en="First Communion">Primera Comunión</h3><p data-es="Catequesis para niños. Inscripciones al inicio del año escolar." data-en="Religious education for children. Registration at the start of the school year.">Catequesis para niños. Inscripciones al inicio del año escolar.</p></div>
+      <div class="card"><div class="icon">🕊️</div><h3 data-es="Confirmación" data-en="Confirmation">Confirmación</h3><p data-es="Preparación para jóvenes y adultos." data-en="Preparation for youth and adults.">Preparación para jóvenes y adultos.</p></div>
+      <div class="card"><div class="icon">💍</div><h3 data-es="Matrimonio" data-en="Marriage">Matrimonio</h3><p data-es="Favor de comunicarse al menos seis meses antes de la fecha deseada." data-en="Please contact us at least six months before your desired date.">Favor de comunicarse al menos seis meses antes de la fecha deseada.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="ministerios" class="alt">
+  <div class="container">
+    <div class="section-title">
+      <h2 data-es="Ministerios" data-en="Ministries">Ministerios</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="icon">🎶</div><h3 data-es="Coro" data-en="Choir">Coro</h3><p data-es="Alabamos a Dios con nuestras voces en cada Misa." data-en="We praise God with our voices at every Mass.">Alabamos a Dios con nuestras voces en cada Misa.</p></div>
+      <div class="card"><div class="icon">🙌</div><h3 data-es="Grupo de Jóvenes" data-en="Youth Group">Grupo de Jóvenes</h3><p data-es="Fe, amistad y servicio para jóvenes de 14 a 25 años." data-en="Faith, friendship and service for ages 14–25.">Fe, amistad y servicio para jóvenes de 14 a 25 años.</p></div>
+      <div class="card"><div class="icon">📖</div><h3 data-es="Estudio Bíblico" data-en="Bible Study">Estudio Bíblico</h3><p data-es="Profundizamos juntos en la Palabra de Dios." data-en="Growing together in the Word of God.">Profundizamos juntos en la Palabra de Dios.</p></div>
+      <div class="card"><div class="icon">🤝</div><h3 data-es="Pastoral Social" data-en="Outreach">Pastoral Social</h3><p data-es="Despensa y ayuda a familias necesitadas." data-en="Food pantry and help for families in need.">Despensa y ayuda a familias necesitadas.</p></div>
+    </div>
+    <p style="text-align:center;margin-top:28px;color:var(--muted)" class="placeholder" data-es="[Lista de ministerios por confirmar con la página de Facebook]" data-en="[Ministry list to be confirmed from the Facebook page]">[Lista de ministerios por confirmar con la página de Facebook]</p>
+  </div>
+</section>
+
+<section id="eventos">
+  <div class="container">
+    <div class="section-title">
+      <h2 data-es="Próximos Eventos" data-en="Upcoming Events">Próximos Eventos</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="grid">
+      <div class="event"><div class="date"><div class="d">16</div><div class="m">Dic</div></div><div><h3 data-es="Posadas Navideñas" data-en="Christmas Posadas">Posadas Navideñas</h3><p data-es="16–24 de diciembre · 7:00 PM · Salón parroquial" data-en="December 16–24 · 7:00 PM · Parish hall">16–24 de diciembre · 7:00 PM · Salón parroquial</p></div></div>
+      <div class="event"><div class="date"><div class="d">24</div><div class="m">Dic</div></div><div><h3 data-es="Misa de Nochebuena" data-en="Christmas Eve Mass">Misa de Nochebuena</h3><p class="placeholder">10:00 PM</p></div></div>
+      <div class="event"><div class="date"><div class="d">25</div><div class="m">Dic</div></div><div><h3 data-es="Misa de Navidad" data-en="Christmas Day Mass">Misa de Navidad</h3><p class="placeholder">10:30 AM · 12:30 PM</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="donate">
+  <div class="container">
+    <h2 data-es="Apoya a tu Parroquia" data-en="Support Your Parish">Apoya a tu Parroquia</h2>
+    <p data-es="Tu generosidad sostiene nuestra misión, nuestros ministerios y el cuidado de nuestro templo." data-en="Your generosity sustains our mission, our ministries and the care of our church.">Tu generosidad sostiene nuestra misión, nuestros ministerios y el cuidado de nuestro templo.</p>
+    <a href="#" class="btn btn-gold" data-es="Donar en línea" data-en="Give Online">Donar en línea</a>
+  </div>
+</section>
+
+<section id="contacto" class="alt">
+  <div class="container">
+    <div class="section-title">
+      <h2 data-es="Visítanos" data-en="Visit Us">Visítanos</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="contact">
+      <div class="contact-info">
+        <p><strong data-es="Dirección" data-en="Address">Dirección</strong><span class="placeholder">123 Calle Principal, Ciudad, Estado 00000</span></p>
+        <p><strong data-es="Teléfono" data-en="Phone">Teléfono</strong><span class="placeholder">(000) 000-0000</span></p>
+        <p><strong data-es="Correo" data-en="Email">Correo</strong><span class="placeholder">info@parroquia.org</span></p>
+        <p><strong data-es="Horario de Oficina" data-en="Office Hours">Horario de Oficina</strong><span class="placeholder">Lun–Vie 9:00 AM – 5:00 PM</span></p>
+        <p><strong>Facebook</strong><a href="https://www.facebook.com/share/1LR5zJt2Ht/" target="_blank" rel="noopener" data-es="Síguenos en Facebook" data-en="Follow us on Facebook">Síguenos en Facebook</a></p>
+      </div>
+      <div class="map" data-es="[ Mapa de Google ]" data-en="[ Google Map ]">[ Mapa de Google ]</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Parroquia San Juan Pablo II · <span data-es="Prototipo — la información resaltada en amarillo está por confirmar." data-en="Prototype — information highlighted in yellow is still to be confirmed.">Prototipo — la información resaltada en amarillo está por confirmar.</span></p>
+</footer>
+
+<script>
+  const btn = document.getElementById('langBtn');
+  let lang = 'es';
+  btn.addEventListener('click', () => {
+    lang = lang === 'es' ? 'en' : 'es';
+    document.documentElement.lang = lang;
+    btn.textContent = lang === 'es' ? 'EN' : 'ES';
+    document.querySelectorAll('[data-' + lang + ']').forEach(el => { el.textContent = el.dataset[lang]; });
+  });
+  const menu = document.getElementById('menu');
+  document.getElementById('menuBtn').addEventListener('click', () => menu.classList.toggle('open'));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+</script>
+</body>
+</html>
