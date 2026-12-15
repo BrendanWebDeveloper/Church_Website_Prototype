@@ -89,6 +89,9 @@
   .schedule li { padding: 2px 0; display: flex; gap: 8px; }
   .schedule b { color: var(--navy); flex: 0 0 40px; }
   .tip { margin-top: 6px; font-size: .9rem; font-weight: 600; color: var(--sepia); }
+  .subhead { font-size: 1.8rem; margin: 40px 0 20px; text-align: center; color: var(--red); }
+  .verse { text-align: center; font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 1.4rem; color: var(--navy); margin-top: 36px; }
+  .verse span { font-size: 1rem; color: var(--muted); }
   .events-note { text-align: center; margin-top: 32px; font-size: 1.05rem; }
   /* Trips */
   .trip { background: var(--cream); border-radius: var(--radius); overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,.06); }
@@ -168,7 +171,7 @@
       <div class="card">
         <h3>Fin de Semana</h3>
         <ul>
-          <li><span>Sábado</span><span class="placeholder">10:30</span></li>
+          <li><span>Sábado</span><span>10:30</span></li>
           <li><span>Domingo</span><span>12:00</span></li>
         </ul>
       </div>
@@ -239,9 +242,10 @@
 <section id="eventos">
   <div class="container">
     <div class="section-title">
-      <h2>Adviento y Navidad 2026</h2>
+      <h2>Adviento y Navidad 2026/27</h2>
       <div class="bar"></div>
     </div>
+    <h3 class="subhead">Adviento 2026</h3>
     <div class="grid events-grid">
       <div class="event" data-end="2026-11-29"><div class="date"><div class="d">29</div><div class="m">Nov</div></div><div><h3>Inicio del Adviento</h3><p>Presentación y bendición de los niños que recibirán la Primera Comunión.</p><p>Bendición de la corona de Adviento · Misa a las 12:00</p></div></div>
       <div class="event" data-end="2026-12-08"><div class="date"><div class="d">8</div><div class="m">Dic</div></div><div><h3>Inmaculada Concepción</h3><p>Clausura del Año Mariano Parroquial · Misa a las 12:00</p><p>Aniversario del estandarte de la Orden de Caballeros de San Juan Pablo II</p></div></div>
@@ -251,9 +255,23 @@
       <div class="event" data-end="2026-12-17"><div class="date"><div class="d" style="font-size:1.3rem">16–17</div><div class="m">Dic</div></div><div><h3>Navidad con «The Chosen»</h3><p>Celebración con los grupos de Confirmación</p><p>Capítulo «Los Tres Reyes» · 18:00</p></div></div>
       <div class="event" data-end="2026-12-19"><div class="date"><div class="d">19</div><div class="m">Dic</div></div><div><h3>Retiro de Adviento</h3><ul class="schedule"><li><b>07:30</b> Misa «Rorate Coeli»</li><li><b>08:30</b> Chocolate con churros</li><li><b>09:00</b> Meditación y tercer encuentro de la Misión Diocesana «Camino Contigo»</li><li><b>11:00</b> Rezo del Santo Rosario</li></ul></div></div>
       <div class="event" data-end="2026-12-19"><div class="date"><div class="d">19</div><div class="m">Dic</div></div><div><h3>Belén Viviente · IV Concierto de Villancicos</h3><p>Con la participación del Coro de la Parroquia y los niños de Catequesis, con villancicos entre las escenas del Belén.</p><p><strong>18:00 · Entrada libre</strong></p></div></div>
-      <div class="event" data-end="2026-12-24"><div class="date"><div class="d">24</div><div class="m">Dic</div></div><div><h3>Misa del Gallo</h3><p class="placeholder">[Hora por confirmar]</p></div></div>
-      <div class="event" data-end="2026-12-25"><div class="date"><div class="d">25</div><div class="m">Dic</div></div><div><h3>Natividad del Señor</h3><p class="placeholder">[Hora por confirmar]</p></div></div>
     </div>
+    <h3 class="subhead">Celebraciones de Navidad 2026/27</h3>
+    <div class="grid events-grid">
+      <div class="event" data-end="2026-12-24"><div class="date"><div class="d">24</div><div class="m">Dic</div></div><div><h3>Misa del Gallo</h3><p><strong>24:00</strong> · Misa</p></div></div>
+      <div class="event" data-end="2026-12-25"><div class="date"><div class="d">25</div><div class="m">Dic</div></div><div><h3>Natividad del Señor</h3><p><strong>12:00</strong> · Misa</p></div></div>
+      <div class="event" data-end="2026-12-26"><div class="date"><div class="d">26</div><div class="m">Dic</div></div><div><h3>San Esteban, protomártir</h3><p><strong>10:30</strong> · Misa</p></div></div>
+      <div class="event" data-end="2026-12-27"><div class="date"><div class="d">27</div><div class="m">Dic</div></div><div><h3>Sagrada Familia</h3><p><strong>12:00</strong> · Misa</p></div></div>
+      <div class="event" data-end="2026-12-28"><div class="date"><div class="d">28</div><div class="m">Dic</div></div><div><h3>Santos Mártires Inocentes</h3><p><strong>19:30</strong> · Misa y Rosario por la Vida</p></div></div>
+      <div class="event" data-end="2026-12-29"><div class="date"><div class="d">29</div><div class="m">Dic</div></div><div><h3>Santo Tomás Becket</h3><p><strong>19:30</strong> · Misa y celebración de Navidad de los grupos parroquiales</p></div></div>
+      <div class="event" data-end="2026-12-31"><div class="date"><div class="d">31</div><div class="m">Dic</div></div><div><h3>Fin de Año</h3><p><strong>17:30</strong> · Misa con Vísperas, Bendición con el Santísimo y recitación del Te Deum</p></div></div>
+      <div class="event" data-end="2027-01-01"><div class="date"><div class="d">1</div><div class="m">Ene</div></div><div><h3>Santa María, Madre de Dios</h3><p><strong>12:00</strong> · Misa</p></div></div>
+      <div class="event" data-end="2027-01-02"><div class="date"><div class="d">2</div><div class="m">Ene</div></div><div><h3>Santísimo Nombre de Jesús</h3><p><strong>10:30</strong> · Misa</p></div></div>
+      <div class="event" data-end="2027-01-03"><div class="date"><div class="d">3</div><div class="m">Ene</div></div><div><h3>Domingo II después de Navidad</h3><p><strong>12:00</strong> · Misa</p></div></div>
+      <div class="event" data-end="2027-01-06"><div class="date"><div class="d">6</div><div class="m">Ene</div></div><div><h3>Epifanía del Señor</h3><p><strong>12:00</strong> · Misa. Después, degustación de Roscón de Reyes y sidra</p></div></div>
+      <div class="event" data-end="2027-01-10"><div class="date"><div class="d">10</div><div class="m">Ene</div></div><div><h3>Bautismo del Señor</h3><p><strong>12:00</strong> · Misa</p></div></div>
+    </div>
+    <p class="verse">«Hoy, en la ciudad de David, os ha nacido un Salvador, el Mesías, el Señor» <span>(Lucas 2,11)</span></p>
     <p class="events-note">Cada <strong>lunes</strong> a las 20:00: <strong>Hora Totus Tuus</strong>, Adoración Eucarística.</p>
   </div>
 </section>
