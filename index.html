@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Parroquia San Juan Pablo II · Albacete</title>
+<meta name="claude:search" content="Prototipo de sitio web de una parroquia católica en español. Página única con horario de Misas, sacramentos, grupos parroquiales, calendario de Adviento y Navidad, peregrinaciones y datos de contacto. Diseño azul marino y dorado con tarjetas, adaptado a móvil.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -103,7 +104,7 @@
   .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
   .contact-info p { margin-bottom: 14px; }
   .contact-info strong { color: var(--navy); display: block; }
-  .map { border-radius: var(--radius); background: repeating-linear-gradient(45deg, #e8e3d6, #e8e3d6 12px, #f1ede3 12px, #f1ede3 24px); min-height: 280px; display: grid; place-items: center; color: var(--muted); font-weight: 600; }
+  .map { border-radius: var(--radius); background: repeating-linear-gradient(45deg, #e8e3d6, #e8e3d6 12px, #f1ede3 12px, #f1ede3 24px); min-height: 280px; display: grid; place-items: center; color: var(--navy); font-weight: 600; text-align: center; text-decoration: none; line-height: 1.8; }
 
   footer { background: var(--navy-dark); color: #c8cbe0; text-align: center; padding: 30px 20px; font-size: .9rem; }
   footer a { color: var(--gold); }
@@ -295,7 +296,7 @@
         <p><strong>Redes sociales</strong>Facebook, X, Instagram, YouTube y Telegram: <span class="placeholder">@SaAlbaJuanPabloII</span></p>
         <p><strong>Telegram</strong><a href="https://t.me/AlbaJuanPabloII" target="_blank" rel="noopener">Canal de actividades de la parroquia</a></p>
       </div>
-      <iframe class="map" title="Mapa" loading="lazy" style="border:0;width:100%" src="https://maps.google.com/maps?q=Carretera%20de%20Madrid%2029%2C%2002005%20Albacete&amp;z=16&amp;output=embed"></iframe>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Carretera+de+Madrid+29+02005+Albacete" target="_blank" rel="noopener"><span>📍 Ctra. de Madrid, 29 bajo<br>02005 Albacete<br><strong>Ver en Google Maps →</strong></span></a>
     </div>
   </div>
 </section>
