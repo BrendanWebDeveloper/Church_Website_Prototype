@@ -83,6 +83,17 @@
   .schedule li { padding: 2px 0; display: flex; gap: 8px; }
   .schedule b { color: var(--navy); flex: 0 0 40px; }
   .events-note { text-align: center; margin-top: 32px; font-size: 1.05rem; }
+  /* Trips */
+  .trip { background: var(--cream); border-radius: var(--radius); overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,.06); }
+  .trip-top { height: 120px; display: grid; place-items: center; font-size: 3rem; }
+  .trip-body { padding: 20px 22px 24px; text-align: center; }
+  .trip-body h3 { font-size: 1.6rem; }
+  .trip-date { color: #a0522d; font-style: italic; font-weight: 600; margin-top: 4px; }
+  .trip-note { font-size: .85rem; color: var(--muted); margin-top: 6px; }
+  .trip-info { margin-top: 40px; text-align: center; background: var(--navy); color: #fff; border-radius: var(--radius); padding: 28px 20px; }
+  .trip-info h3 { color: var(--gold); font-size: 1.6rem; margin-bottom: 8px; }
+  .trip-info a { color: #fff; }
+
   /* Donate */
   .donate { background: var(--navy); color: #fff; text-align: center; }
   .donate h2 { color: #fff; font-size: 2.4rem; margin-bottom: 12px; }
@@ -120,6 +131,7 @@
         <li><a href="#sacramentos">Sacramentos</a></li>
         <li><a href="#ministerios">Ministerios</a></li>
         <li><a href="#eventos">Eventos</a></li>
+        <li><a href="#peregrinaciones">Peregrinaciones</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
     </nav>
@@ -239,6 +251,26 @@
   </div>
 </section>
 
+<section id="peregrinaciones" class="alt">
+  <div class="container">
+    <div class="section-title">
+      <h2>Peregrinaciones 2027</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="grid">
+      <div class="trip"><div class="trip-top" style="background:linear-gradient(135deg,#c98b4a,#e7c58f)"><span>🏛️</span></div><div class="trip-body"><h3>Roma y Asís</h3><p class="trip-date">Del 5 al 9 de febrero</p></div></div>
+      <div class="trip"><div class="trip-top" style="background:linear-gradient(135deg,#4a6e8a,#9db8a0)"><span>🏰</span></div><div class="trip-body"><h3>Escocia</h3><p class="trip-date">Del 22 al 29 de mayo</p></div></div>
+      <div class="trip"><div class="trip-top" style="background:linear-gradient(135deg,#b5683f,#e3b46f)"><span>⛪</span></div><div class="trip-body"><h3>Región de Murcia</h3><p class="trip-date">Del 24 al 29 de junio</p><p class="trip-note">XII Peregrinación · España, tierra de María</p></div></div>
+      <div class="trip"><div class="trip-top" style="background:linear-gradient(135deg,#8a7a4a,#d4c08a)"><span>🫒</span></div><div class="trip-body"><h3>Tierra Santa</h3><p class="trip-date">Del 23 al 30 de agosto</p></div></div>
+    </div>
+    <div class="trip-info">
+      <h3>Información e inscripciones</h3>
+      <p>En el despacho parroquial · Ctra. de Madrid, 29 · 02005 Albacete</p>
+      <p><a href="tel:+34648491579">648 49 15 79</a> · <a href="https://wa.me/34648491579" target="_blank" rel="noopener">WhatsApp</a> · <a href="mailto:sanjuanpablo@diocesisalbacete.org">sanjuanpablo@diocesisalbacete.org</a></p>
+    </div>
+  </div>
+</section>
+
 <section class="donate">
   <div class="container">
     <h2>Apoya a tu Parroquia</h2>
@@ -260,6 +292,7 @@
         <p><strong>Correo</strong><a href="mailto:sanjuanpablo@diocesisalbacete.org">sanjuanpablo@diocesisalbacete.org</a></p>
         <p><strong>Despacho Parroquial</strong><span class="placeholder">Martes y jueves 18:00 – 19:30</span></p>
         <p><strong>Facebook</strong><a href="https://www.facebook.com/share/1LR5zJt2Ht/" target="_blank" rel="noopener">Síguenos en Facebook</a></p>
+        <p><strong>Redes sociales</strong>Facebook, X, Instagram, YouTube y Telegram: <span class="placeholder">@SaAlbaJuanPabloII</span></p>
         <p><strong>Telegram</strong><a href="https://t.me/AlbaJuanPabloII" target="_blank" rel="noopener">Canal de actividades de la parroquia</a></p>
       </div>
       <iframe class="map" title="Mapa" loading="lazy" style="border:0;width:100%" src="https://maps.google.com/maps?q=Carretera%20de%20Madrid%2029%2C%2002005%20Albacete&amp;z=16&amp;output=embed"></iframe>
