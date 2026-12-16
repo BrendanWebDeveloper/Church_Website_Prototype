@@ -24,7 +24,7 @@ A prototype website for the **Parroquia San Juan Pablo II**, a Catholic parish i
 | **Adviento y Navidad 2026/27** | Full Advent and Christmas programme; past events grey out automatically |
 | **Carteles** | Swipeable gallery of the parish's posters with a full-screen viewer |
 | **Peregrinaciones 2027** | Rome & Assisi, Scotland, Región de Murcia and the Holy Land, with sign-up details |
-| **Visítanos** | Address, phone, WhatsApp, email, Google Maps link, Facebook and Telegram |
+| **Visítanos** | Address, phone, email, Google Maps link and social media buttons (Facebook, Instagram, Telegram, WhatsApp) |
 
 ## Screenshots
 
@@ -90,7 +90,6 @@ The colours are taken from the parish logo and defined once at the top of the st
 - Confession and Rosary times
 - Parish office (despacho) hours
 - Parish priest's name and the history of the parish
-- Social media handle (the posters show `@SaAlbaJuanPabloII`; the Telegram channel is `AlbaJuanPabloII`)
 - Any other parish groups (Cáritas, youth group, etc.)
 
 ## Credits

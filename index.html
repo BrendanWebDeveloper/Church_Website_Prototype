@@ -127,6 +127,10 @@
   .lb-prev { left: 10px; } .lb-next { right: 10px; }
   @media (prefers-reduced-motion: reduce) { .poster img { transition: none; } html { scroll-behavior: auto; } }
 
+  .socials { display: flex; flex-wrap: wrap; gap: 10px; margin-top: -6px; }
+  .socials a { display: inline-block; padding: 8px 16px; border-radius: 20px; background: var(--navy); color: #fff; text-decoration: none; font-weight: 600; font-size: .9rem; }
+  .socials a:hover { background: var(--navy-dark); }
+
   /* Donate */
   .donate { background: var(--navy); color: #fff; text-align: center; }
   .donate h2 { color: #fff; font-size: 2.4rem; margin-bottom: 12px; }
@@ -372,9 +376,13 @@
         <p><strong>Teléfono</strong><a href="tel:+34648491579">648 49 15 79</a> · <a href="https://wa.me/34648491579" target="_blank" rel="noopener">WhatsApp</a></p>
         <p><strong>Correo</strong><a href="mailto:sanjuanpablo@diocesisalbacete.org">sanjuanpablo@diocesisalbacete.org</a></p>
         <p><strong>Despacho Parroquial</strong><span class="placeholder">Martes y jueves 18:00 – 19:30</span></p>
-        <p><strong>Facebook</strong><a href="https://www.facebook.com/share/1LR5zJt2Ht/" target="_blank" rel="noopener">Síguenos en Facebook</a></p>
-        <p><strong>Redes sociales</strong>Facebook, X, Instagram, YouTube y Telegram: <span class="placeholder">@SaAlbaJuanPabloII</span></p>
-        <p><strong>Telegram</strong><a href="https://t.me/AlbaJuanPabloII" target="_blank" rel="noopener">Canal de actividades de la parroquia</a></p>
+        <p><strong>Redes sociales · @AlbaJuanPabloII</strong></p>
+        <p class="socials">
+          <a href="https://www.facebook.com/share/1LR5zJt2Ht/" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/albajuanpabloii/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://t.me/AlbaJuanPabloII" target="_blank" rel="noopener">Telegram</a>
+          <a href="https://wa.me/34648491579" target="_blank" rel="noopener">WhatsApp</a>
+        </p>
       </div>
       <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Carretera+de+Madrid+29+02005+Albacete" target="_blank" rel="noopener"><span>📍 Ctra. de Madrid, 29 bajo<br>02005 Albacete<br><strong>Ver en Google Maps →</strong></span></a>
     </div>
