@@ -23,6 +23,7 @@ A prototype website for the **Parroquia San Juan Pablo II**, a Catholic parish i
 | **Ministerios** | Parish choir, catechesis, Confirmation groups, Orden de Caballeros de San Juan Pablo II |
 | **Adviento y Navidad 2026/27** | Full Advent and Christmas programme; past events grey out automatically |
 | **Carteles** | Swipeable gallery of the parish's posters with a full-screen viewer |
+| **Vida Parroquial** | Photo posts from parish life (text, hashtags and a photo mosaic that opens full screen), with links to Instagram and Facebook |
 | **Peregrinaciones 2027** | Rome & Assisi, Scotland, Región de Murcia and the Holy Land, with sign-up details |
 | **Visítanos** | Address, phone, email, Google Maps link and social media buttons (Facebook, Instagram, Telegram, WhatsApp) |
 
@@ -41,6 +42,11 @@ The original parish posters sit in a horizontal gallery. Tapping one opens it fu
 
 ![Carteles de la Parroquia](docs/screenshots/poster-gallery.jpg)
 ![Full-screen poster viewer](docs/screenshots/poster-viewer.jpg)
+
+### Parish life posts
+Each post shows its date, title and text (with a "Leer más" button for long posts) next to a photo mosaic. Tapping a photo opens all of the post's photos full screen.
+
+![Vida Parroquial](docs/screenshots/vida-parroquial.jpg)
 
 ### Pilgrimages 2027
 ![Peregrinaciones 2027](docs/screenshots/pilgrimages.jpg)
@@ -63,6 +69,7 @@ img/
   logo.png, logo-sm.png    Round parish logo (hero and menu bar)
   fachada.jpg              Photo of the parish entrance
   carteles/                Parish posters: <name>.jpg (full size) and <name>-mini.jpg (gallery)
+  vida/<date>-<name>/       Photos for each parish-life post: 01.jpg, 01-mini.jpg, 02.jpg …
 docs/screenshots/          Images used in this README
 ```
 
@@ -73,6 +80,7 @@ Everything lives in `index.html`.
 - **Mass times:** the `<section id="misas">` block. Each line is an `<li>` with the day and time.
 - **Events:** each event is a `<div class="event" data-end="YYYY-MM-DD">` card inside `<section id="eventos">`. The `data-end` date is the last day of the event; after it passes, the card greys out automatically.
 - **Posters:** add the image to `img/carteles/` (a full-size and a `-mini` version), add a `<button class="poster" data-i="…">` to the gallery, and add the file to the `P` list in the script at the bottom of the page. The `data-i` number is the poster's position in that list.
+- **Parish life posts:** put the photos in a new folder under `img/vida/` (a full-size `NN.jpg` and a `NN-mini.jpg` for each), then add an entry at the top of the `POSTS` list in the script with its `date`, `title`, `text` (one string per paragraph), `tags` and `photos` (paths without `.jpg`). Newest posts go first.
 - **Placeholders:** anything wrapped in `class="placeholder"` shows with a yellow highlight. Remove the class once the information is confirmed.
 
 ### Colour scheme
