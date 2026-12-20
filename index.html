@@ -448,6 +448,13 @@
   menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
   { const P=[["img/carteles/adviento-2026.jpg","Programa de Adviento 2026"],["img/carteles/rorate-coeli.jpg","Misa «Rorate Coeli» · 14–23 dic"],["img/carteles/retiro-adviento.jpg","Retiro de Adviento · 19 dic"],["img/carteles/belen-viviente.jpg","Belén Viviente · 19 dic"],["img/carteles/navidad-2026-27.jpg","Celebraciones de Navidad 2026/27"],["img/carteles/peregrinaciones-2027.jpg","Peregrinaciones 2027"]];
     const POSTS=[
+      { date:"19 de diciembre de 2026", title:"Belén Viviente y Concierto de Villancicos",
+        text:["Nuestra comunidad parroquial vivió en la tarde de ayer un entrañable momento de alegría, ilusión y fe con el concierto de villancicos y la representación navideña protagonizada por los niños de nuestros grupos de catequesis y el Coro Parroquial.",
+              "A través de los cantos y la escenificación del nacimiento de Jesús, nos han ayudado a recordar el verdadero sentido de la Navidad: Dios que se hace Niño y viene a nuestro encuentro para llenar nuestros corazones de amor, paz y esperanza.",
+              "Nuestro más sincero agradecimiento a los niños, catequistas, miembros del coro, familias y a todos los que, con su dedicación y entusiasmo, han hecho posible este hermoso encuentro parroquial.",
+              "Que la alegría del nacimiento del Niño Jesús ilumine nuestros hogares y fortalezca nuestra fe."],
+        tags:[],
+        photos:Array.from({length:17},(_,i)=>"img/vida/2026-12-19-belen-viviente/"+String(i+1).padStart(2,"0")) },
       { date:"19 de diciembre de 2026", title:"Retiro de Adviento",
         text:["Hoy hemos vivido una intensa y fructífera mañana de retiro de Adviento, que comenzaba con la celebración de la Misa Rorate Caeli y el rezo del Santo Rosario, poniendo nuestra mirada en María, modelo de espera y esperanza.",
               "Tras compartir un rico desayuno con chocolate y churros, hemos continuado con una meditación que nos ha ayudado a profundizar en el sentido del Adviento, entroncando este tiempo de gracia con la Misión Diocesana.",
@@ -482,7 +489,7 @@
           <h3>${esc(po.title)}</h3>
           <div class="post-text clamp" id="pt${k}">${po.text.map(t=>`<p>${esc(t)}</p>`).join('')}</div>
           <button class="more" type="button" data-more="${k}" aria-expanded="false">Leer más</button>
-          <div class="tags">${po.tags.map(t=>`<span>#${esc(t)}</span>`).join('')}</div>
+          ${po.tags.length?`<div class="tags">${po.tags.map(t=>`<span>#${esc(t)}</span>`).join('')}</div>`:''}
         </div>
         <div class="mosaic">${po.photos.slice(0,SHOW).map((f,i)=>`
           <button type="button" data-post="${k}" data-p="${i}" aria-label="Ver foto ${i+1} de ${po.photos.length}: ${esc(po.title)}">
